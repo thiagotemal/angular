@@ -2,14 +2,14 @@ import { Livro, GeneroLiterario } from "./src/app/componentes/livro/livro.interf
 
 const romance: GeneroLiterario = {
   id: '1',
-  descricao: 'Romance',
-  livros: []
+  descricao: 'romance',
+  livros: [],
 };
 
 const distopia: GeneroLiterario = {
   id: '2',
-  descricao: 'Distopia',
-  livros: []
+  descricao: 'distopia',
+  livros: [],
 };
 
 const fantasia: GeneroLiterario = {
@@ -20,8 +20,8 @@ const fantasia: GeneroLiterario = {
 
 const satira: GeneroLiterario = {
   id: '4',
-  descricao: 'Sátira',
-  livros: []
+  descricao: 'satira',
+  livros: [],
 };
 
 export const livros: Livro[] = [

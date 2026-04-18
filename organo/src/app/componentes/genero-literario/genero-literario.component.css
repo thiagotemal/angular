@@ -44,11 +44,11 @@
   border-bottom: 4px solid #82CFFA;
 }
 
-.misterio {
+.distopia {
   background-color: #E9FFE3;
 }
 
-.generos .misterio {
+.generos .distopia {
   border-bottom: 4px solid #A6D157;
 }
 
@@ -60,11 +60,11 @@
   border-bottom: 4px solid #E06B69;
 }
 
-.ficcao-cientifica {
+.satira{
   background-color: #FFF0FA;
 }
 
-.generos .ficcao-cientifica {
+.generos .satira {
   border-bottom: 4px solid #DB6EBF;
 }
 

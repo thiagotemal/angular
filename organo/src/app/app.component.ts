@@ -10,8 +10,8 @@ import { GeneroLiterarioComponent } from "./componentes/genero-literario/genero-
   imports: [
     CabecalhoComponent,
     RodapeComponent,
-    ListaLivrosComponent,
-    GeneroLiterarioComponent
+    ListaLivrosComponent
+
 ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'

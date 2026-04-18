@@ -1,4 +1,4 @@
-<section >
+<section class="livro" [ngClass]="livro().genero.descricao">
   <button name="favorito-btn" (click)="favoritar()">
     <span >{{ livro().favorito ? '❤️' : '🤍' }}</span>
   </button>

@@ -26,24 +26,24 @@ export class ListaLivrosComponent implements OnInit {
     this.generos = [
       {
         id: '1',
-        descricao: 'Romance',
+        descricao: 'romance',
         livros: this.livrosPorGenero.get('1') ?? [],
       },
       {
         id: '2',
-        descricao: 'Distopia',
+        descricao: 'distopia',
         livros: this.livrosPorGenero.get('2') ?? [],
       },
       {
         id: '3',
-        descricao: 'Fantasia',
+        descricao: 'fantasia',
         livros: this.livrosPorGenero.get(' 3') ?? [],
       },
       {
         id: '4',
-        descricao: 'Sátira',
+        descricao: 'sátira',
         livros: this.livrosPorGenero.get('4') ?? [],
-      }
+      },
     ];
 
     console.log(this.livrosPorGenero);

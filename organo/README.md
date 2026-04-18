@@ -1,59 +1,68 @@
 # Organo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.24.
+## Descrição
 
-## Development server
+Organo é uma aplicação em Angular para exibir gêneros literários e seus livros. O projeto demonstra o uso de componentes, templates e renderização de listas dinâmicas.
 
-To start a local development server, run:
+## Instalação
+
+1. Clone o repositório ou baixe o projeto.
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+3. Inicie o servidor de desenvolvimento:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4. Abra o navegador em:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Compilação
+
+Para compilar o projeto em modo de produção, execute:
 
 ```bash
-ng generate --help
+ng build --configuration production
 ```
 
-## Building
+A versão compilada será gerada em `dist/organo`.
 
-To build the project run:
+Para compilar em modo de desenvolvimento, use:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Deploy
 
-## Running unit tests
+Depois de compilar, publique os arquivos gerados na pasta `dist/organo` em um servidor web ou serviço de hospedagem estática.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Exemplos de deploy:
+
+- GitHub Pages: copie os arquivos para o branch `gh-pages`.
+- Vercel/Netlify: configure o diretório de saída como `dist/organo`.
+- Servidor próprio: aponte o root do servidor para `dist/organo`.
+
+## Versões
+
+- Angular CLI: 19.2.24
+- Angular: compatível com a versão gerada pelo Angular CLI 19
+- Node.js: recomendado 18 ou superior
+- npm: recomendado 10 ou superior
+
+## Comandos úteis
 
 ```bash
-ng test
+npm install      # instalar dependências
+ng serve         # iniciar servidor local
+ng build         # compilar projeto
+ng test          # executar testes unitários
 ```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
